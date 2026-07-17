@@ -1,0 +1,11 @@
+laungage : python(django)
+LLM : ollama
+databass: postgresql
+app : user ask(prompt) a app creation request with the idea and the programming laungage to use and the databass to use after the request
+is inserted the LLM create the app by creating files not just generating code and after creating all app fils it also create a folder
+and put all the app files in it and after the app is complete the LLM create a dockerfile and create 2 docker containers 
+one for the app and one for the databass after all this has happend the LLM responed to the user with
+URL/PORT
+containers ID
+containers status
+after app is finished post in github
